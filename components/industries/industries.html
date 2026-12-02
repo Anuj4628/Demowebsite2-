@@ -1,6 +1,7 @@
 <!-- ========================================================================
      OM BOTTLES MFG COMPANY — INDUSTRIES WE SERVE COMPONENT
-     Continuous Horizontal Infinite Marquee Slider with 6 Industry Cards
+     Dynamically displays all products from Our Products in a seamless,
+     interactive horizontal carousel with auto-scroll, arrows & pagination.
      ======================================================================== -->
 <section class="om-industries-section" id="industries" aria-labelledby="industries-heading">
   <div class="om-industries-container">
@@ -8,510 +9,53 @@
     <!-- Section Heading Header -->
     <header class="om-industries-header">
       <div class="om-industries-badge">
-        <span>OUR INDUSTRY APPLICATIONS</span>
+        <span>INDUSTRIES WE SERVE</span>
       </div>
       <h2 id="industries-heading" class="om-industries-title">
         Industries We Serve
       </h2>
       <p class="om-industries-subtitle">
-        From pharmaceutical and chemical packaging to fragrance and water applications, OM Bottles offers aluminium packaging solutions for diverse industry requirements.
+        Explore our complete range of aluminium packaging and dome light products trusted across pharmaceutical, chemical, cosmetic, beverage, veterinary, and lighting applications.
       </p>
     </header>
 
   </div>
 
-  <!-- Full-Width Continuous Horizontal Marquee Slider Wrap -->
-  <div class="om-industries-slider-wrap" role="region" aria-label="Industries We Serve Slider">
-    <div class="om-industries-track" id="industriesTrack">
+  <!-- Full-Width Seamless Product Carousel -->
+  <div class="om-industries-carousel-shell" role="region" aria-roledescription="carousel" aria-label="Industries We Serve Product Showcase">
+    <button
+      type="button"
+      class="om-industries-nav-btn om-industries-prev"
+      id="industriesPrevBtn"
+      aria-label="Previous product"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="15 18 9 12 15 6"></polyline>
+      </svg>
+    </button>
 
-      <!-- ==================================================================
-           SET 1: PRIMARY 6 INDUSTRY CARDS
-           ================================================================== -->
-      <div class="om-industries-group">
-
-        <!-- INDUSTRY 01: PHARMACEUTICAL INDUSTRY -->
-        <a href="pages/products/index.html#pharma-bottles" class="om-industry-card" id="industry-pharma">
-          <div class="om-industry-media">
-            <span class="om-industry-tag">Healthcare & Lab</span>
-            <picture>
-              <source srcset="assets/images/industries/industry-pharma.webp" type="image/webp">
-              <img 
-                src="assets/images/industries/industry-pharma.jpg" 
-                alt="Pure aluminium pharmaceutical bottles in 50ml to 1250ml capacities by OM Bottles MFG Company"
-                class="om-industry-img"
-                width="340"
-                height="255"
-                loading="lazy"
-              />
-            </picture>
-          </div>
-          <div class="om-industry-body">
-            <h3 class="om-industry-card-title">Pharmaceutical Industry</h3>
-            <p class="om-industry-card-desc">
-              Aluminium bottle solutions for pharmaceutical and healthcare packaging applications in 50ml to 1250ml sizes.
-            </p>
-            <div class="om-industry-action">
-              <span>Explore Products</span>
-              <span class="om-industry-action-arrow" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                  <line x1="5" y1="12" x2="19" y2="12"></line>
-                  <polyline points="12 5 19 12 12 19"></polyline>
-                </svg>
-              </span>
-            </div>
-          </div>
-        </a>
-
-        <!-- INDUSTRY 02: CHEMICAL INDUSTRY -->
-        <a href="pages/products/index.html#chemical-bottles" class="om-industry-card" id="industry-chemical">
-          <div class="om-industry-media">
-            <span class="om-industry-tag">Industrial & Agrochemical</span>
-            <picture>
-              <source srcset="assets/images/industries/industry-chemical.webp" type="image/webp">
-              <img 
-                src="assets/images/industries/industry-chemical.jpg" 
-                alt="Durable aluminium packaging options for chemical and industrial formulation storage"
-                class="om-industry-img"
-                width="340"
-                height="255"
-                loading="lazy"
-              />
-            </picture>
-          </div>
-          <div class="om-industry-body">
-            <h3 class="om-industry-card-title">Chemical Industry</h3>
-            <p class="om-industry-card-desc">
-              Aluminium packaging options for a variety of chemical and industrial applications.
-            </p>
-            <div class="om-industry-action">
-              <span>Explore Products</span>
-              <span class="om-industry-action-arrow" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                  <line x1="5" y1="12" x2="19" y2="12"></line>
-                  <polyline points="12 5 19 12 12 19"></polyline>
-                </svg>
-              </span>
-            </div>
-          </div>
-        </a>
-
-        <!-- INDUSTRY 03: COLORFUL BOTTLES INDUSTRY -->
-        <a href="pages/products/index.html#attar-bottles" class="om-industry-card" id="industry-attar">
-          <div class="om-industry-media">
-            <span class="om-industry-tag">Custom Anodized & Colors</span>
-            <picture>
-              <source srcset="assets/images/industries/industry-attar.webp" type="image/webp">
-              <img 
-                src="assets/images/industries/industry-attar.jpg" 
-                alt="Vibrant multi-color anodized aluminium bottles by OM Bottles MFG Company"
-                class="om-industry-img"
-                width="340"
-                height="255"
-                loading="lazy"
-              />
-            </picture>
-          </div>
-          <div class="om-industry-body">
-            <h3 class="om-industry-card-title">Colorful Aluminium Bottles</h3>
-            <p class="om-industry-card-desc">
-              Custom anodized and powder-coated colorful aluminium bottles tailored for luxury cosmetics, modern beverages, and retail packaging.
-            </p>
-            <div class="om-industry-action">
-              <span>Explore Products</span>
-              <span class="om-industry-action-arrow" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                  <line x1="5" y1="12" x2="19" y2="12"></line>
-                  <polyline points="12 5 19 12 12 19"></polyline>
-                </svg>
-              </span>
-            </div>
-          </div>
-        </a>
-              <span class="om-industry-action-arrow" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                  <line x1="5" y1="12" x2="19" y2="12"></line>
-                  <polyline points="12 5 19 12 12 19"></polyline>
-                </svg>
-              </span>
-            </div>
-          </div>
-        </a>
-
-
-        <!-- INDUSTRY: CONICAL BOTTLES PACKAGING -->
-        <a href="pages/products/conical-bottles/index.html" class="om-industry-card" id="industry-conical">
-          <div class="om-industry-media">
-            <span class="om-industry-tag">Precision Pour & Solvents</span>
-            <picture>
-              <source srcset="assets/images/industries/industry-conical.webp" type="image/webp">
-              <img 
-                src="assets/images/industries/industry-conical.jpg" 
-                alt="Conical shoulder aluminium bottles for chemical and laboratory packaging"
-                class="om-industry-img"
-                width="340"
-                height="255"
-                loading="lazy"
-              />
-            </picture>
-          </div>
-          <div class="om-industry-body">
-            <h3 class="om-industry-card-title">Conical Bottles</h3>
-            <p class="om-industry-card-desc">
-              Ergonomic sloped conical shoulder aluminium containers designed for safe storage, controlled dispensing, and minimal residue of chemicals and fluids.
-            </p>
-            <div class="om-industry-action">
-              <span>Explore Products</span>
-              <span class="om-industry-action-arrow" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                  <line x1="5" y1="12" x2="19" y2="12"></line>
-                  <polyline points="12 5 19 12 12 19"></polyline>
-                </svg>
-              </span>
-            </div>
-          </div>
-        </a>
-
-
-        <!-- INDUSTRY: ANIMAL HEALTHCARE & VETERINARY -->
-        <a href="pages/products/veterinary-bottles/index.html" class="om-industry-card" id="industry-veterinary">
-          <div class="om-industry-media">
-            <span class="om-industry-tag">Veterinary & Animal Health</span>
-            <picture>
-              <source srcset="assets/images/industries/industry-veterinary.webp" type="image/webp">
-              <img 
-                src="assets/images/industries/industry-veterinary.jpg" 
-                alt="Animal Healthcare and Veterinary Vitamin Liquid Packaging Bottles"
-                class="om-industry-img"
-                width="340"
-                height="255"
-                loading="lazy"
-              />
-            </picture>
-          </div>
-          <div class="om-industry-body">
-            <h3 class="om-industry-card-title">Vitamin Liquid – Animal Healthcare</h3>
-            <p class="om-industry-card-desc">
-              Light-blocking, tamper-evident aluminium packaging tailored for dairy cattle, livestock, poultry liquid vitamins, and oral feed supplements.
-            </p>
-            <div class="om-industry-action">
-              <span>Explore Products</span>
-              <span class="om-industry-action-arrow" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                  <line x1="5" y1="12" x2="19" y2="12"></line>
-                  <polyline points="12 5 19 12 12 19"></polyline>
-                </svg>
-              </span>
-            </div>
-          </div>
-        </a>
-
-        <!-- INDUSTRY 04: PERFUME INDUSTRY -->
-        <a href="pages/products/index.html#perfume-bottles" class="om-industry-card" id="industry-perfume">
-          <div class="om-industry-media">
-            <span class="om-industry-tag">Cosmetics & Perfumery</span>
-            <picture>
-              <source srcset="assets/images/industries/industry-perfume.webp" type="image/webp">
-              <img 
-                src="assets/images/industries/industry-perfume.jpg" 
-                alt="Sophisticated brushed metallic aluminium bottles for luxury perfume and cosmetic lines"
-                class="om-industry-img"
-                width="340"
-                height="255"
-                loading="lazy"
-              />
-            </picture>
-          </div>
-          <div class="om-industry-body">
-            <h3 class="om-industry-card-title">Perfume & Fragrance Industry</h3>
-            <p class="om-industry-card-desc">
-              Packaging options for perfume and fragrance products in different bottle sizes.
-            </p>
-            <div class="om-industry-action">
-              <span>Explore Products</span>
-              <span class="om-industry-action-arrow" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                  <line x1="5" y1="12" x2="19" y2="12"></line>
-                  <polyline points="12 5 19 12 12 19"></polyline>
-                </svg>
-              </span>
-            </div>
-          </div>
-        </a>
-
-        <!-- INDUSTRY 05: WATER PACKAGING -->
-        <a href="pages/products/index.html#water-bottles" class="om-industry-card" id="industry-water">
-          <div class="om-industry-media">
-            <span class="om-industry-tag">Beverage & Hydration</span>
-            <picture>
-              <source srcset="assets/images/industries/industry-water.webp" type="image/webp">
-              <img 
-                src="assets/images/industries/industry-water.jpg" 
-                alt="Eco-friendly recyclable aluminium water bottles for premium beverage and commercial packaging"
-                class="om-industry-img"
-                width="340"
-                height="255"
-                loading="lazy"
-              />
-            </picture>
-          </div>
-          <div class="om-industry-body">
-            <h3 class="om-industry-card-title">Water Packaging Industry</h3>
-            <p class="om-industry-card-desc">
-              Aluminium bottle options for water packaging requirements across different capacities.
-            </p>
-            <div class="om-industry-action">
-              <span>Explore Products</span>
-              <span class="om-industry-action-arrow" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                  <line x1="5" y1="12" x2="19" y2="12"></line>
-                  <polyline points="12 5 19 12 12 19"></polyline>
-                </svg>
-              </span>
-            </div>
-          </div>
-        </a>
-
-        <!-- INDUSTRY 06: LIGHTING INDUSTRY -->
-        <a href="pages/products/index.html#dome-lights" class="om-industry-card" id="industry-lighting">
-          <div class="om-industry-media">
-            <span class="om-industry-tag">Architectural & Commercial</span>
-            <picture>
-              <source srcset="assets/images/industries/industry-lighting.webp" type="image/webp">
-              <img 
-                src="assets/images/industries/industry-lighting.jpg" 
-                alt="Colorful manufactured architectural dome lights for commercial and decorative lighting installations"
-                class="om-industry-img"
-                width="340"
-                height="255"
-                loading="lazy"
-              />
-            </picture>
-          </div>
-          <div class="om-industry-body">
-            <h3 class="om-industry-card-title">Lighting & Dome Light Applications</h3>
-            <p class="om-industry-card-desc">
-              Dome light products in different colours and sizes for varied lighting requirements.
-            </p>
-            <div class="om-industry-action">
-              <span>Explore Products</span>
-              <span class="om-industry-action-arrow" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                  <line x1="5" y1="12" x2="19" y2="12"></line>
-                  <polyline points="12 5 19 12 12 19"></polyline>
-                </svg>
-              </span>
-            </div>
-          </div>
-        </a>
-
+    <div class="om-industries-slider-wrap" id="industriesSliderWrap">
+      <div class="om-industries-track" id="industriesTrack" aria-live="off">
+        <!-- Dynamically populated from #products-showcase by components/industries/industries.js -->
       </div>
+    </div>
 
-      <!-- ==================================================================
-           SET 2: DUPLICATE GROUP FOR SEAMLESS 100% INFINITE LOOP
-           (aria-hidden="true" to preserve screen reader accessibility)
-           ================================================================== -->
-      <div class="om-industries-group" aria-hidden="true">
+    <button
+      type="button"
+      class="om-industries-nav-btn om-industries-next"
+      id="industriesNextBtn"
+      aria-label="Next product"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="9 18 15 12 9 6"></polyline>
+      </svg>
+    </button>
+  </div>
 
-        <!-- DUPLICATE 01: PHARMACEUTICAL INDUSTRY -->
-        <a href="pages/products/index.html#pharma-bottles" class="om-industry-card" tabindex="-1">
-          <div class="om-industry-media">
-            <span class="om-industry-tag">Healthcare & Lab</span>
-            <picture>
-              <source srcset="assets/images/industries/industry-pharma.webp" type="image/webp">
-              <img 
-                src="assets/images/industries/industry-pharma.jpg" 
-                alt=""
-                class="om-industry-img"
-                width="340"
-                height="255"
-                loading="lazy"
-              />
-            </picture>
-          </div>
-          <div class="om-industry-body">
-            <h3 class="om-industry-card-title">Pharmaceutical Industry</h3>
-            <p class="om-industry-card-desc">
-              Aluminium bottle solutions for pharmaceutical and healthcare packaging applications in 50ml to 1250ml sizes.
-            </p>
-            <div class="om-industry-action">
-              <span>Explore Products</span>
-              <span class="om-industry-action-arrow">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                  <line x1="5" y1="12" x2="19" y2="12"></line>
-                  <polyline points="12 5 19 12 12 19"></polyline>
-                </svg>
-              </span>
-            </div>
-          </div>
-        </a>
-
-        <!-- DUPLICATE 02: CHEMICAL INDUSTRY -->
-        <a href="pages/products/index.html#chemical-bottles" class="om-industry-card" tabindex="-1">
-          <div class="om-industry-media">
-            <span class="om-industry-tag">Industrial & Agrochemical</span>
-            <picture>
-              <source srcset="assets/images/industries/industry-chemical.webp" type="image/webp">
-              <img 
-                src="assets/images/industries/industry-chemical.jpg" 
-                alt=""
-                class="om-industry-img"
-                width="340"
-                height="255"
-                loading="lazy"
-              />
-            </picture>
-          </div>
-          <div class="om-industry-body">
-            <h3 class="om-industry-card-title">Chemical Industry</h3>
-            <p class="om-industry-card-desc">
-              Aluminium packaging options for a variety of chemical and industrial applications.
-            </p>
-            <div class="om-industry-action">
-              <span>Explore Products</span>
-              <span class="om-industry-action-arrow">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                  <line x1="5" y1="12" x2="19" y2="12"></line>
-                  <polyline points="12 5 19 12 12 19"></polyline>
-                </svg>
-              </span>
-            </div>
-          </div>
-        </a>
-
-        <!-- DUPLICATE 03: COLORFUL BOTTLES INDUSTRY -->
-        <a href="pages/products/index.html#attar-bottles" class="om-industry-card" tabindex="-1">
-          <div class="om-industry-media">
-            <span class="om-industry-tag">Custom Anodized & Colors</span>
-            <picture>
-              <source srcset="assets/images/industries/industry-attar.webp" type="image/webp">
-              <img 
-                src="assets/images/industries/industry-attar.jpg" 
-                alt=""
-                class="om-industry-img"
-                width="340"
-                height="255"
-                loading="lazy"
-              />
-            </picture>
-          </div>
-          <div class="om-industry-body">
-            <h3 class="om-industry-card-title">Colorful Aluminium Bottles</h3>
-            <p class="om-industry-card-desc">
-              Custom anodized and powder-coated colorful aluminium bottles tailored for luxury cosmetics, modern beverages, and retail packaging.
-            </p>
-            <div class="om-industry-action">
-              <span>Explore Products</span>
-              <span class="om-industry-action-arrow">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                  <line x1="5" y1="12" x2="19" y2="12"></line>
-                  <polyline points="12 5 19 12 12 19"></polyline>
-                </svg>
-              </span>
-            </div>
-          </div>
-        </a>
-
-        <!-- DUPLICATE 04: PERFUME INDUSTRY -->
-        <a href="pages/products/index.html#perfume-bottles" class="om-industry-card" tabindex="-1">
-          <div class="om-industry-media">
-            <span class="om-industry-tag">Cosmetics & Perfumery</span>
-            <picture>
-              <source srcset="assets/images/industries/industry-perfume.webp" type="image/webp">
-              <img 
-                src="assets/images/industries/industry-perfume.jpg" 
-                alt=""
-                class="om-industry-img"
-                width="340"
-                height="255"
-                loading="lazy"
-              />
-            </picture>
-          </div>
-          <div class="om-industry-body">
-            <h3 class="om-industry-card-title">Perfume & Fragrance Industry</h3>
-            <p class="om-industry-card-desc">
-              Packaging options for perfume and fragrance products in different bottle sizes.
-            </p>
-            <div class="om-industry-action">
-              <span>Explore Products</span>
-              <span class="om-industry-action-arrow">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                  <line x1="5" y1="12" x2="19" y2="12"></line>
-                  <polyline points="12 5 19 12 12 19"></polyline>
-                </svg>
-              </span>
-            </div>
-          </div>
-        </a>
-
-        <!-- DUPLICATE 05: WATER PACKAGING -->
-        <a href="pages/products/index.html#water-bottles" class="om-industry-card" tabindex="-1">
-          <div class="om-industry-media">
-            <span class="om-industry-tag">Beverage & Hydration</span>
-            <picture>
-              <source srcset="assets/images/industries/industry-water.webp" type="image/webp">
-              <img 
-                src="assets/images/industries/industry-water.jpg" 
-                alt=""
-                class="om-industry-img"
-                width="340"
-                height="255"
-                loading="lazy"
-              />
-            </picture>
-          </div>
-          <div class="om-industry-body">
-            <h3 class="om-industry-card-title">Water Packaging Industry</h3>
-            <p class="om-industry-card-desc">
-              Aluminium bottle options for water packaging requirements across different capacities.
-            </p>
-            <div class="om-industry-action">
-              <span>Explore Products</span>
-              <span class="om-industry-action-arrow">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                  <line x1="5" y1="12" x2="19" y2="12"></line>
-                  <polyline points="12 5 19 12 12 19"></polyline>
-                </svg>
-              </span>
-            </div>
-          </div>
-        </a>
-
-        <!-- DUPLICATE 06: LIGHTING INDUSTRY -->
-        <a href="pages/products/index.html#dome-lights" class="om-industry-card" tabindex="-1">
-          <div class="om-industry-media">
-            <span class="om-industry-tag">Architectural & Commercial</span>
-            <picture>
-              <source srcset="assets/images/industries/industry-lighting.webp" type="image/webp">
-              <img 
-                src="assets/images/industries/industry-lighting.jpg" 
-                alt=""
-                class="om-industry-img"
-                width="340"
-                height="255"
-                loading="lazy"
-              />
-            </picture>
-          </div>
-          <div class="om-industry-body">
-            <h3 class="om-industry-card-title">Lighting & Dome Light Applications</h3>
-            <p class="om-industry-card-desc">
-              Dome light products in different colours and sizes for varied lighting requirements.
-            </p>
-            <div class="om-industry-action">
-              <span>Explore Products</span>
-              <span class="om-industry-action-arrow">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                  <line x1="5" y1="12" x2="19" y2="12"></line>
-                  <polyline points="12 5 19 12 12 19"></polyline>
-                </svg>
-              </span>
-            </div>
-          </div>
-        </a>
-
-      </div>
-
+  <!-- Pagination Indicators (Dynamically Populated) -->
+  <div class="om-industries-pagination-wrap">
+    <div class="om-industries-pagination" id="industriesPagination" role="tablist" aria-label="Industries carousel pagination">
+      <!-- Populated dynamically to match Our Products count -->
     </div>
   </div>
 
@@ -535,4 +79,3 @@
   </div>
 
 </section>
-

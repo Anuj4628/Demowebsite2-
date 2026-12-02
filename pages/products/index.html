@@ -95,8 +95,27 @@
               </div>
             </div>
           </li>
-          <li class="om-nav-item" data-page="certificates">
-            <a href="../certificates/index.html" class="om-nav-link">Certificates</a>
+          <li class="om-nav-item om-nav-item-dropdown" data-page="certificates">
+            <a href="../certificates/index.html" class="om-nav-link om-dropdown-trigger" aria-haspopup="true" aria-expanded="false">
+              <span>Certificates</span>
+              <svg class="om-chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </a>
+            <div class="om-dropdown-menu" role="menu" aria-label="Certificates Submenu">
+              <div class="om-dropdown-item" role="none">
+                <a href="../certificates/index.html#gst-certificate" class="om-dropdown-link" role="menuitem">
+                  <span>GST Registration Certificate</span>
+                  <svg class="om-dropdown-arrow" viewBox="0 0 24 24" fill="none"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </a>
+              </div>
+              <div class="om-dropdown-item" role="none">
+                <a href="../../certificates/om-bottles-gst-registration-certificate.pdf" class="om-dropdown-link" role="menuitem" target="_blank" rel="noopener noreferrer">
+                  <span>View Official PDF</span>
+                  <svg class="om-dropdown-arrow" viewBox="0 0 24 24" fill="none"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </a>
+              </div>
+            </div>
           </li>
           <li class="om-nav-item" data-page="contact">
             <a href="../contact/index.html" class="om-nav-link">Contact Us</a>
@@ -161,7 +180,18 @@
           <a href="dome-lights/index.html" class="om-mobile-sublink">Aluminium Dome Lights</a>
         </div>
       </li>
-      <li class="om-mobile-nav-item" data-page="certificates"><a href="../certificates/index.html" class="om-mobile-nav-link">Certificates</a></li>
+      <li class="om-mobile-nav-item has-accordion" data-page="certificates">
+        <button class="om-mobile-accordion-btn" type="button" aria-expanded="false">
+          <span>Certificates</span>
+          <svg class="om-mobile-accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </button>
+        <div class="om-mobile-submenu">
+          <a href="../certificates/index.html#gst-certificate" class="om-mobile-sublink">GST Registration Certificate</a>
+          <a href="../../certificates/om-bottles-gst-registration-certificate.pdf" class="om-mobile-sublink" target="_blank" rel="noopener noreferrer">View Official PDF</a>
+        </div>
+      </li>
       <li class="om-mobile-nav-item" data-page="contact"><a href="../contact/index.html" class="om-mobile-nav-link">Contact Us</a></li>
     </ul>
 
@@ -292,7 +322,7 @@
               <source srcset="../../assets/images/products/pharma-bottles.webp" type="image/webp">
               <img 
                 src="../../assets/images/products/pharma-bottles.jpg" 
-                alt="Silver aluminium pharmaceutical bottles with coloured caps"
+                alt="Pure aluminium pharmaceutical bottles in 50ml, 100ml, 250ml, 500ml, and 1250ml sizes with white ribbed caps"
                 class="om-category-img"
                 width="600"
                 height="450"
@@ -551,17 +581,17 @@
         </p>
       </header>
 
-      <!-- 6 Application Cards Grid -->
+      <!-- 8 Target Application Cards Grid (Synced with Our Products) -->
       <div class="om-apps-grid">
 
-        <!-- App 1: Pharmaceutical Applications -->
+        <!-- App 1: Pharma Bottles -->
         <a href="pharma-bottles/index.html" class="om-app-card">
           <div class="om-app-media">
             <picture>
-              <source srcset="../../assets/images/industries/industry-pharma.webp" type="image/webp">
+              <source srcset="../../assets/images/products/pharma-bottles.webp" type="image/webp">
               <img 
-                src="../../assets/images/industries/industry-pharma.jpg" 
-                alt="Pharmaceutical Applications" 
+                src="../../assets/images/products/pharma-bottles.jpg" 
+                alt="Pure aluminium pharmaceutical bottles in 50ml, 100ml, 250ml, 500ml, and 1250ml sizes with white ribbed caps" 
                 class="om-app-img"
                 width="600"
                 height="450"
@@ -571,9 +601,9 @@
           </div>
           <div class="om-app-body">
             <h3 class="om-app-title">Pharmaceutical Applications</h3>
-            <p class="om-app-desc">Light-shielded, hygienic aluminium packaging for liquid medicines, tonics, and lab reagents.</p>
+            <p class="om-app-desc">Reliable aluminium packaging solutions for pharmaceutical and healthcare applications, available in 50ml to 1250ml capacity ranges.</p>
             <div class="om-app-action">
-              <span>Explore Category</span>
+              <span>Explore Pharma Bottles</span>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
                 <line x1="5" y1="12" x2="19" y2="12"></line>
                 <polyline points="12 5 19 12 12 19"></polyline>
@@ -582,14 +612,14 @@
           </div>
         </a>
 
-        <!-- App 2: Chemical Packaging -->
+        <!-- App 2: Chemical Bottles -->
         <a href="chemical-bottles/index.html" class="om-app-card">
           <div class="om-app-media">
             <picture>
-              <source srcset="../../assets/images/industries/industry-chemical.webp" type="image/webp">
+              <source srcset="../../assets/images/products/chemical-bottles.webp" type="image/webp">
               <img 
-                src="../../assets/images/industries/industry-chemical.jpg" 
-                alt="Chemical Packaging" 
+                src="../../assets/images/products/chemical-bottles.jpg" 
+                alt="Matte black industrial chemical aluminium bottles with ribbed closures by OM Bottles MFG Company" 
                 class="om-app-img"
                 width="600"
                 height="450"
@@ -598,10 +628,10 @@
             </picture>
           </div>
           <div class="om-app-body">
-            <h3 class="om-app-title">Chemical Packaging</h3>
-            <p class="om-app-desc">Corrosion-resistant aluminium bottles for industrial chemicals, lubricants, and agrochemical solutions.</p>
+            <h3 class="om-app-title">Chemical & Industrial Packaging</h3>
+            <p class="om-app-desc">Durable aluminium bottle solutions designed for a wide range of chemical, agrochemical, solvent, and industrial packaging requirements.</p>
             <div class="om-app-action">
-              <span>Explore Category</span>
+              <span>Explore Chemical Bottles</span>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
                 <line x1="5" y1="12" x2="19" y2="12"></line>
                 <polyline points="12 5 19 12 12 19"></polyline>
@@ -610,14 +640,14 @@
           </div>
         </a>
 
-        <!-- App 3: Colorful & Custom Packaging -->
+        <!-- App 3: Colorful Aluminium Bottles -->
         <a href="attar-bottles/index.html" class="om-app-card">
           <div class="om-app-media">
             <picture>
-              <source srcset="../../assets/images/industries/industry-attar.webp" type="image/webp">
+              <source srcset="../../assets/images/products/attar-bottles.webp" type="image/webp">
               <img 
-                src="../../assets/images/industries/industry-attar.jpg" 
-                alt="Colorful & Custom Packaging" 
+                src="../../assets/images/products/attar-bottles.jpg" 
+                alt="Vibrant multi-colour anodized aluminium bottles in factory production facility by OM Bottles MFG Company" 
                 class="om-app-img"
                 width="600"
                 height="450"
@@ -626,10 +656,10 @@
             </picture>
           </div>
           <div class="om-app-body">
-            <h3 class="om-app-title">Colorful & Custom Packaging</h3>
-            <p class="om-app-desc">Airtight, non-reactive containers preserving the purity of traditional ittar and floral extracts.</p>
+            <h3 class="om-app-title">Colorful & Custom Brand Packaging</h3>
+            <p class="om-app-desc">Vibrant multi-color anodized and coated aluminium bottles designed for premium branding, cosmetics, retail packaging, and custom finishes.</p>
             <div class="om-app-action">
-              <span>Explore Category</span>
+              <span>Explore Colorful Bottles</span>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
                 <line x1="5" y1="12" x2="19" y2="12"></line>
                 <polyline points="12 5 19 12 12 19"></polyline>
@@ -638,14 +668,70 @@
           </div>
         </a>
 
-        <!-- App 4: Perfume & Fragrance Packaging -->
+        <!-- App 4: Conical Bottles -->
+        <a href="conical-bottles/index.html" class="om-app-card">
+          <div class="om-app-media">
+            <picture>
+              <source srcset="../../assets/images/products/conical-bottles.webp" type="image/webp">
+              <img 
+                src="../../assets/images/products/conical-bottles.jpg" 
+                alt="Conical shoulder aluminium bottles in 50ml, 100ml, 250ml, and 500ml sizes by OM Bottles MFG Company" 
+                class="om-app-img"
+                width="600"
+                height="450"
+                loading="lazy"
+              />
+            </picture>
+          </div>
+          <div class="om-app-body">
+            <h3 class="om-app-title">Conical Shoulder & Lab Pouring</h3>
+            <p class="om-app-desc">Seamless conical shoulder aluminium bottles engineered for smooth pouring, residue-free dispensing, and high chemical resistance.</p>
+            <div class="om-app-action">
+              <span>Explore Conical Bottles</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </div>
+          </div>
+        </a>
+
+        <!-- App 5: Vitamin Liquid – Animal Healthcare -->
+        <a href="veterinary-bottles/index.html" class="om-app-card">
+          <div class="om-app-media">
+            <picture>
+              <source srcset="../../assets/images/products/veterinary-bottles.webp" type="image/webp">
+              <img 
+                src="../../assets/images/products/veterinary-bottles.jpg" 
+                alt="Vitamin Liquid Animal Healthcare Aluminium Bottles Lineup by OM Bottles MFG Company" 
+                class="om-app-img"
+                width="600"
+                height="450"
+                loading="lazy"
+              />
+            </picture>
+          </div>
+          <div class="om-app-body">
+            <h3 class="om-app-title">Vitamin Liquid – Animal Healthcare</h3>
+            <p class="om-app-desc">High-barrier aluminium bottles engineered for animal healthcare, veterinary liquid vitamins, mineral supplements, and oral tonics with tamper-evident caps.</p>
+            <div class="om-app-action">
+              <span>Explore Animal Healthcare</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </div>
+          </div>
+        </a>
+
+        <!-- App 6: Perfume & Fragrance Packaging -->
         <a href="perfume-bottles/index.html" class="om-app-card">
           <div class="om-app-media">
             <picture>
-              <source srcset="../../assets/images/industries/industry-perfume.webp" type="image/webp">
+              <source srcset="../../assets/images/products/perfume-bottles.webp" type="image/webp">
               <img 
-                src="../../assets/images/industries/industry-perfume.jpg" 
-                alt="Perfume & Fragrance Packaging" 
+                src="../../assets/images/products/perfume-bottles.jpg" 
+                alt="Vibrant metallic aluminium perfume and fragrance bottles collection by OM Bottles MFG Company" 
                 class="om-app-img"
                 width="600"
                 height="450"
@@ -655,9 +741,9 @@
           </div>
           <div class="om-app-body">
             <h3 class="om-app-title">Perfume & Fragrance Packaging</h3>
-            <p class="om-app-desc">Aesthetic brushed aluminium bottles with mist atomisers for commercial perfumes and body sprays.</p>
+            <p class="om-app-desc">Versatile aluminium packaging options for perfume, body mists, and cosmetic fragrance applications in multiple sizes and designs.</p>
             <div class="om-app-action">
-              <span>Explore Category</span>
+              <span>Explore Perfume Bottles</span>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
                 <line x1="5" y1="12" x2="19" y2="12"></line>
                 <polyline points="12 5 19 12 12 19"></polyline>
@@ -666,14 +752,14 @@
           </div>
         </a>
 
-        <!-- App 5: Water Packaging -->
+        <!-- App 7: Water Packaging -->
         <a href="water-bottles/index.html" class="om-app-card">
           <div class="om-app-media">
             <picture>
-              <source srcset="../../assets/images/industries/industry-water.webp" type="image/webp">
+              <source srcset="../../assets/images/products/water-bottles.webp" type="image/webp">
               <img 
-                src="../../assets/images/industries/industry-water.jpg" 
-                alt="Water Packaging" 
+                src="../../assets/images/products/water-bottles.jpg" 
+                alt="Practical aluminium water bottles in silver, navy, and red finishes with carabiner loop caps" 
                 class="om-app-img"
                 width="600"
                 height="450"
@@ -682,10 +768,10 @@
             </picture>
           </div>
           <div class="om-app-body">
-            <h3 class="om-app-title">Water Packaging</h3>
-            <p class="om-app-desc">Reusable, food-grade lined aluminium bottles for pure mineral water and lifestyle hydration.</p>
+            <h3 class="om-app-title">Water & Beverage Packaging</h3>
+            <p class="om-app-desc">Lightweight and practical food-grade lined aluminium bottle solutions for water and lifestyle hydration across different available capacities.</p>
             <div class="om-app-action">
-              <span>Explore Category</span>
+              <span>Explore Water Bottles</span>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
                 <line x1="5" y1="12" x2="19" y2="12"></line>
                 <polyline points="12 5 19 12 12 19"></polyline>
@@ -694,14 +780,14 @@
           </div>
         </a>
 
-        <!-- App 6: Lighting Applications -->
+        <!-- App 8: Lighting Applications -->
         <a href="dome-lights/index.html" class="om-app-card">
           <div class="om-app-media">
             <picture>
-              <source srcset="../../assets/images/industries/industry-lighting.webp" type="image/webp">
+              <source srcset="../../assets/images/products/dome-lights.webp" type="image/webp">
               <img 
-                src="../../assets/images/industries/industry-lighting.jpg" 
-                alt="Lighting Applications" 
+                src="../../assets/images/products/dome-lights.jpg" 
+                alt="Showroom display of powder-coated colourful hanging pendant dome lights and aluminium reflectors" 
                 class="om-app-img"
                 width="600"
                 height="450"
@@ -710,10 +796,10 @@
             </picture>
           </div>
           <div class="om-app-body">
-            <h3 class="om-app-title">Lighting Applications</h3>
-            <p class="om-app-desc">Architectural dome light shades, cluster pendants, and industrial LED high-bay reflectors.</p>
+            <h3 class="om-app-title">Architectural Dome Lighting</h3>
+            <p class="om-app-desc">Explore our spun aluminium dome shades, reflectors, and pendant lighting range available in different colours, sizes, and designs.</p>
             <div class="om-app-action">
-              <span>Explore Category</span>
+              <span>Explore Dome Lights</span>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
                 <line x1="5" y1="12" x2="19" y2="12"></line>
                 <polyline points="12 5 19 12 12 19"></polyline>
@@ -840,8 +926,8 @@
               </div>
               <div class="om-contact-content">
                 <span class="om-contact-label">OM Bottles Mfg Company</span>
-                <span class="om-contact-value">Mahaveer Industrial Estate, Naik Pada, Waliv, Vasai East, PIN 401208, Maharashtra, India.</span>
-                <a href="https://www.google.com/maps/search/?api=1&query=Mahaveer+Industrial+Estate+Naik+Pada+Waliv+Vasai+East+401208+Maharashtra+India" target="_blank" rel="noopener noreferrer" class="om-directions-link">
+                <span class="om-contact-value">New Mahavir Industrial Estate, Naik Pada, Waliv, Vasai East, PIN 401208, Maharashtra, India.</span>
+                <a href="https://www.google.com/maps/search/?api=1&query=New+Mahavir+Industrial+Estate+Naik+Pada+Waliv+Vasai+East+401208+Maharashtra+India" target="_blank" rel="noopener noreferrer" class="om-directions-link">
                   <span>Get Directions</span>
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
                 </a>

@@ -11,6 +11,10 @@
   <link rel="stylesheet" href="../../styles/variables.css">
   <link rel="stylesheet" href="../../styles/main.css">
   <link rel="stylesheet" href="../../components/navbar/navbar.css">
+  <link rel="stylesheet" href="../../components/cta/cta.css">
+  <link rel="stylesheet" href="../../components/footer/footer.css">
+  <link rel="stylesheet" href="../../components/floating-contact/floating-contact.css">
+  <link rel="stylesheet" href="certificates.css">
 </head>
 <body>
 
@@ -83,8 +87,27 @@
               </div>
             </div>
           </li>
-          <li class="om-nav-item is-active" data-page="certificates">
-            <a href="index.html" class="om-nav-link">Certificates</a>
+          <li class="om-nav-item om-nav-item-dropdown is-active" data-page="certificates">
+            <a href="index.html" class="om-nav-link om-dropdown-trigger" aria-haspopup="true" aria-expanded="false">
+              <span>Certificates</span>
+              <svg class="om-chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </a>
+            <div class="om-dropdown-menu" role="menu" aria-label="Certificates Submenu">
+              <div class="om-dropdown-item" role="none">
+                <a href="index.html#gst-certificate" class="om-dropdown-link is-active" role="menuitem">
+                  <span>GST Registration Certificate</span>
+                  <svg class="om-dropdown-arrow" viewBox="0 0 24 24" fill="none"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </a>
+              </div>
+              <div class="om-dropdown-item" role="none">
+                <a href="../../certificates/om-bottles-gst-registration-certificate.pdf" class="om-dropdown-link" role="menuitem" target="_blank" rel="noopener noreferrer">
+                  <span>View Official PDF</span>
+                  <svg class="om-dropdown-arrow" viewBox="0 0 24 24" fill="none"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </a>
+              </div>
+            </div>
           </li>
           <li class="om-nav-item" data-page="contact">
             <a href="../contact/index.html" class="om-nav-link">Contact Us</a>
@@ -153,8 +176,17 @@
           <a href="../products/dome-lights/index.html" class="om-mobile-sublink">Aluminium Dome Lights</a>
         </div>
       </li>
-      <li class="om-mobile-nav-item is-active" data-page="certificates">
-        <a href="index.html" class="om-mobile-nav-link">Certificates</a>
+      <li class="om-mobile-nav-item has-accordion is-active" data-page="certificates">
+        <button class="om-mobile-accordion-btn" type="button" aria-expanded="true">
+          <span>Certificates</span>
+          <svg class="om-mobile-accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </button>
+        <div class="om-mobile-submenu">
+          <a href="index.html#gst-certificate" class="om-mobile-sublink is-active">GST Registration Certificate</a>
+          <a href="../../certificates/om-bottles-gst-registration-certificate.pdf" class="om-mobile-sublink" target="_blank" rel="noopener noreferrer">View Official PDF</a>
+        </div>
       </li>
       <li class="om-mobile-nav-item" data-page="contact">
         <a href="../contact/index.html" class="om-mobile-nav-link">Contact Us</a>
@@ -171,6 +203,306 @@
       </a>
     </div>
   </aside>
+
+  <!-- ========================================================================
+       1. CERTIFICATES PAGE HERO
+       ======================================================================== -->
+  <section class="om-cert-hero" aria-labelledby="certificates-hero-title">
+    <div class="om-cert-container">
+      <nav class="om-breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span>/</span>
+        <span class="om-breadcrumb-current">Certificates</span>
+      </nav>
+
+      <div class="om-cert-hero-inner">
+        <div class="om-cert-badge">
+          <span>STATUTORY REGISTRATIONS & COMPLIANCE</span>
+        </div>
+        <h1 id="certificates-hero-title" class="om-cert-hero-title">
+          Company Certificates & <span class="highlight-red">Business Credentials</span>
+        </h1>
+        <p class="om-cert-hero-desc">
+          Inspect OM Bottles MFG Company's official registration records. View every page directly online or download the complete digitally issued certificate PDF.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       2. GST REGISTRATION CERTIFICATE SHOWCASE
+       ======================================================================== -->
+  <section class="om-cert-section" id="gst-certificate" aria-labelledby="gst-cert-heading">
+    <div class="om-cert-container">
+      <article class="om-cert-card">
+
+        <div class="om-cert-card-top">
+          <div>
+            <div class="om-cert-status-pill">
+              <span class="om-cert-status-dot" aria-hidden="true"></span>
+              <span>Government of India • Form GST REG-06</span>
+            </div>
+            <h2 id="gst-cert-heading" class="om-cert-title">GST Registration Certificate</h2>
+            <p class="om-cert-subtitle">
+              Goods and Services Tax Registration Certificate issued for OM BOTTLES MFG COMPANY.
+            </p>
+          </div>
+
+          <div class="om-cert-actions">
+            <a
+              href="../../certificates/om-bottles-gst-registration-certificate.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="om-btn-cert-primary"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+              <span>View Full PDF</span>
+            </a>
+            <a
+              href="../../certificates/om-bottles-gst-registration-certificate.pdf"
+              download="OM-Bottles-GST-Registration-Certificate.pdf"
+              class="om-btn-cert-secondary"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download PDF</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Official Registration Details -->
+        <div class="om-cert-meta-grid">
+          <div class="om-cert-meta-item">
+            <span class="om-cert-meta-label">Registration Number (GSTIN)</span>
+            <div class="om-cert-meta-value om-cert-gstin-row">
+              <span class="om-cert-gstin-code">27AHUPY3316J1ZL</span>
+              <button type="button" id="copyGstinBtn" class="om-cert-copy-btn" data-copy="27AHUPY3316J1ZL">Copy</button>
+            </div>
+          </div>
+
+          <div class="om-cert-meta-item">
+            <span class="om-cert-meta-label">Trade Name</span>
+            <span class="om-cert-meta-value">OM BOTTLES MFG COMPANY</span>
+          </div>
+
+          <div class="om-cert-meta-item">
+            <span class="om-cert-meta-label">Legal Name (Proprietor)</span>
+            <span class="om-cert-meta-value">Deepakkumar Yadav</span>
+          </div>
+
+          <div class="om-cert-meta-item">
+            <span class="om-cert-meta-label">Constitution / Type</span>
+            <span class="om-cert-meta-value">Proprietorship (Regular)</span>
+          </div>
+
+          <div class="om-cert-meta-item">
+            <span class="om-cert-meta-label">Date of Validity</span>
+            <span class="om-cert-meta-value">From 14/11/2017</span>
+          </div>
+
+          <div class="om-cert-meta-item">
+            <span class="om-cert-meta-label">Date of Issue</span>
+            <span class="om-cert-meta-value">24/03/2023</span>
+          </div>
+
+          <div class="om-cert-meta-item om-cert-meta-item-wide">
+            <span class="om-cert-meta-label">Address of Principal Place of Business</span>
+            <span class="om-cert-meta-value">
+              Bharat Rubber Company, Ground Floor, Gala No 106, New Mahavir Industrial Estate, Naikpada Road, Valiv Vasai East, Vasai Virar, Palghar, Maharashtra, 401208
+            </span>
+          </div>
+        </div>
+
+        <!-- 3-Page Document Preview -->
+        <h3 class="om-cert-pages-heading">Certificate Document Pages (Click any page to enlarge)</h3>
+        <div class="om-cert-pages-grid">
+          <button
+            type="button"
+            class="om-cert-page-card"
+            data-full-src="../../assets/images/certificates/gst-certificate-page-1.jpg"
+            data-page-title="Page 1 — Form GST REG-06 Registration Certificate"
+          >
+            <div class="om-cert-page-thumb">
+              <picture>
+                <source srcset="../../assets/images/certificates/gst-certificate-page-1.webp" type="image/webp">
+                <img src="../../assets/images/certificates/gst-certificate-page-1.jpg" alt="GST Registration Certificate Page 1 - Form GST REG-06" loading="lazy" />
+              </picture>
+              <span class="om-cert-zoom-hint">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                <span>Zoom</span>
+              </span>
+            </div>
+            <div class="om-cert-page-caption">
+              <span>Form GST REG-06</span>
+              <span class="om-cert-page-tag">Page 1 of 3</span>
+            </div>
+          </button>
+
+          <button
+            type="button"
+            class="om-cert-page-card"
+            data-full-src="../../assets/images/certificates/gst-certificate-page-2.jpg"
+            data-page-title="Page 2 — Annexure A (Additional Place of Business)"
+          >
+            <div class="om-cert-page-thumb">
+              <picture>
+                <source srcset="../../assets/images/certificates/gst-certificate-page-2.webp" type="image/webp">
+                <img src="../../assets/images/certificates/gst-certificate-page-2.jpg" alt="GST Registration Certificate Page 2 - Annexure A" loading="lazy" />
+              </picture>
+              <span class="om-cert-zoom-hint">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                <span>Zoom</span>
+              </span>
+            </div>
+            <div class="om-cert-page-caption">
+              <span>Annexure A</span>
+              <span class="om-cert-page-tag">Page 2 of 3</span>
+            </div>
+          </button>
+
+          <button
+            type="button"
+            class="om-cert-page-card"
+            data-full-src="../../assets/images/certificates/gst-certificate-page-3.jpg"
+            data-page-title="Page 3 — Annexure B (Details of Proprietor)"
+          >
+            <div class="om-cert-page-thumb">
+              <picture>
+                <source srcset="../../assets/images/certificates/gst-certificate-page-3.webp" type="image/webp">
+                <img src="../../assets/images/certificates/gst-certificate-page-3.jpg" alt="GST Registration Certificate Page 3 - Annexure B" loading="lazy" />
+              </picture>
+              <span class="om-cert-zoom-hint">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                <span>Zoom</span>
+              </span>
+            </div>
+            <div class="om-cert-page-caption">
+              <span>Annexure B</span>
+              <span class="om-cert-page-tag">Page 3 of 3</span>
+            </div>
+          </button>
+        </div>
+
+      </article>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal for Enlarged Certificate Viewing -->
+  <div class="om-cert-modal" id="certLightboxModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="certModalTitle">
+    <div class="om-cert-modal-dialog">
+      <div class="om-cert-modal-header">
+        <span class="om-cert-modal-title" id="certModalTitle">Certificate Page Preview</span>
+        <button type="button" class="om-cert-modal-close" id="certModalClose" aria-label="Close certificate preview">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="om-cert-modal-body">
+        <img src="" alt="" id="certModalImg" class="om-cert-modal-img" />
+      </div>
+      <div class="om-cert-modal-footer">
+        <button type="button" class="om-cert-modal-nav" id="certModalPrev">&larr; Previous Page</button>
+        <button type="button" class="om-cert-modal-nav" id="certModalNext">Next Page &rarr;</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       PROFESSIONAL FOOTER — OM BOTTLES MFG COMPANY
+       ======================================================================== -->
+  <footer class="om-footer" role="contentinfo">
+    <div class="om-footer-container">
+      <div class="om-footer-grid">
+        <div class="om-footer-col om-footer-col-brand">
+          <a href="../../index.html" class="om-footer-logo-card" aria-label="OM Bottles MFG Company Home">
+            <img src="../../assets/images/logo/om-bottles-logo.png" alt="OM BOTTLES MFG COMPANY" class="om-footer-logo-img" width="260" height="64" loading="lazy" />
+          </a>
+          <p class="om-footer-intro">
+            OM Bottles MFG COMPANY offers aluminium bottle solutions for different packaging and industrial applications, along with a range of related products.
+          </p>
+        </div>
+
+        <div class="om-footer-col">
+          <h3 class="om-footer-title">Quick Links</h3>
+          <ul class="om-footer-links">
+            <li class="om-footer-link-item"><a href="../../index.html">Home</a></li>
+            <li class="om-footer-link-item"><a href="../about/index.html">About Us</a></li>
+            <li class="om-footer-link-item"><a href="../products/index.html">Products</a></li>
+            <li class="om-footer-link-item"><a href="index.html">Certificates</a></li>
+            <li class="om-footer-link-item"><a href="../contact/index.html">Contact Us</a></li>
+            <li class="om-footer-link-item"><a href="../get-quote/index.html">Get Quote</a></li>
+          </ul>
+        </div>
+
+        <div class="om-footer-col">
+          <h3 class="om-footer-title">Our Products</h3>
+          <ul class="om-footer-links">
+            <li class="om-footer-link-item"><a href="../products/pharma-bottles/index.html">Pharma Bottles</a></li>
+            <li class="om-footer-link-item"><a href="../products/chemical-bottles/index.html">Chemical Bottles</a></li>
+            <li class="om-footer-link-item"><a href="../products/attar-bottles/index.html">Colorful Aluminium Bottles</a></li>
+            <li class="om-footer-link-item"><a href="../products/conical-bottles/index.html">Conical Aluminium Bottles</a></li>
+            <li class="om-footer-link-item"><a href="../products/veterinary-bottles/index.html">Vitamin Liquid – Animal Healthcare</a></li>
+            <li class="om-footer-link-item"><a href="../products/perfume-bottles/index.html">Perfume Bottles</a></li>
+            <li class="om-footer-link-item"><a href="../products/water-bottles/index.html">Water Bottles</a></li>
+            <li class="om-footer-link-item"><a href="../products/dome-lights/index.html">Dome Lights</a></li>
+          </ul>
+        </div>
+
+        <div class="om-footer-col">
+          <h3 class="om-footer-title">Contact Information</h3>
+          <ul class="om-footer-contact-list">
+            <li class="om-footer-contact-item">
+              <div class="om-contact-content">
+                <span class="om-contact-label">OM Bottles Mfg Company</span>
+                <span class="om-contact-value">
+                  New Mahavir Industrial Estate, Naik Pada, Waliv, Vasai East, PIN 401208, Maharashtra, India.
+                </span>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=New+Mahavir+Industrial+Estate+Naik+Pada+Waliv+Vasai+East+401208+Maharashtra+India"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="om-directions-link"
+                >
+                  <span>Get Directions</span>
+                </a>
+              </div>
+            </li>
+            <li class="om-footer-contact-item">
+              <div class="om-contact-content">
+                <span class="om-contact-label">Primary Contact / WhatsApp</span>
+                <a href="tel:+918898419781" class="om-contact-value">+91 8898419781</a>
+              </div>
+            </li>
+            <li class="om-footer-contact-item">
+              <div class="om-contact-content">
+                <span class="om-contact-label">Email Enquiry</span>
+                <a href="mailto:ombottlesdeepak@gmail.com" class="om-contact-value">ombottlesdeepak@gmail.com</a>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="om-footer-bottom">
+        <p class="om-footer-copyright">
+          &copy; <span id="currentYear"></span> OM Bottles MFG COMPANY. All Rights Reserved.
+        </p>
+        <ul class="om-footer-bottom-links">
+          <li><a href="../contact/index.html">Contact</a></li>
+          <li><a href="../get-quote/index.html">Request Quote</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
 
   <!-- GLOBAL FLOATING CONTACT BUTTONS (WHATSAPP & CALL NOW) -->
   <aside class="om-floating-contact-container" aria-label="Quick Contact Actions">
@@ -199,6 +531,7 @@
   </aside>
 
   <script type="module" src="../../components/navbar/navbar.js"></script>
+  <script type="module" src="../../components/footer/footer.js"></script>
+  <script type="module" src="certificates.js"></script>
 </body>
 </html>
-

@@ -464,66 +464,66 @@ export const APPLICATIONS = [
   {
     id: 'pharma-app',
     title: 'Pharmaceutical Applications',
-    desc: 'Light-shielded, hygienic aluminium packaging for liquid medicines, tonics, and lab reagents.',
+    desc: 'Reliable aluminium packaging solutions for pharmaceutical and healthcare applications, available in 50ml to 1250ml capacity ranges.',
     targetCategory: 'pharma-bottles',
-    image: 'assets/images/industries/industry-pharma.jpg',
-    webp: 'assets/images/industries/industry-pharma.webp'
+    image: 'assets/images/products/pharma-bottles.jpg',
+    webp: 'assets/images/products/pharma-bottles.webp'
   },
   {
     id: 'chemical-app',
-    title: 'Chemical Packaging',
-    desc: 'Corrosion-resistant aluminium bottles for industrial chemicals, lubricants, and agrochemical solutions.',
+    title: 'Chemical & Industrial Packaging',
+    desc: 'Durable aluminium bottle solutions designed for a wide range of chemical, agrochemical, solvent, and industrial packaging requirements.',
     targetCategory: 'chemical-bottles',
-    image: 'assets/images/industries/industry-chemical.jpg',
-    webp: 'assets/images/industries/industry-chemical.webp'
+    image: 'assets/images/products/chemical-bottles.jpg',
+    webp: 'assets/images/products/chemical-bottles.webp'
   },
   {
     id: 'attar-app',
-    title: 'Colorful & Custom Packaging',
-    desc: 'Custom anodized and powder-coated colorful aluminium bottles for luxury retail, cosmetics, and modern beverages.',
+    title: 'Colorful & Custom Brand Packaging',
+    desc: 'Vibrant multi-color anodized and coated aluminium bottles designed for premium branding, cosmetics, retail packaging, and custom finishes.',
     targetCategory: 'attar-bottles',
-    image: 'assets/images/industries/industry-attar.jpg',
-    webp: 'assets/images/industries/industry-attar.webp'
+    image: 'assets/images/products/attar-bottles.jpg',
+    webp: 'assets/images/products/attar-bottles.webp'
   },
   {
     id: 'conical-app',
-    title: 'Precision Chemical & Laboratory Fluids',
+    title: 'Conical Shoulder & Lab Pouring',
+    desc: 'Seamless conical shoulder aluminium bottles engineered for smooth pouring, residue-free dispensing, and high chemical resistance.',
     targetCategory: 'conical-bottles',
-    image: 'assets/images/industries/industry-conical.jpg',
-    webp: 'assets/images/industries/industry-conical.webp',
-    description: 'Conical shoulder bottles providing residue-free pouring, 100% light-blocking protection, and airtight containment for laboratory fluids and sensitive chemicals.'
+    image: 'assets/images/products/conical-bottles.jpg',
+    webp: 'assets/images/products/conical-bottles.webp'
   },
   {
     id: 'veterinary-app',
-    title: 'Animal Healthcare & Veterinary Formulations',
+    title: 'Vitamin Liquid – Animal Healthcare',
+    desc: 'High-barrier aluminium bottles engineered for animal healthcare, veterinary liquid vitamins, mineral supplements, and oral tonics with tamper-evident caps.',
     targetCategory: 'veterinary-bottles',
-    image: 'assets/images/industries/industry-veterinary.jpg',
-    webp: 'assets/images/industries/industry-veterinary.webp',
-    description: '100% light-blocking aluminium containers engineered for livestock vitamins, poultry oral supplements, and veterinary feed tonics.'
+    image: 'assets/images/products/veterinary-bottles.jpg',
+    webp: 'assets/images/products/veterinary-bottles.webp'
   },
   {
     id: 'perfume-app',
     title: 'Perfume & Fragrance Packaging',
-    desc: 'Aesthetic brushed aluminium bottles with mist atomisers for commercial perfumes and body sprays.',
+    desc: 'Versatile aluminium packaging options for perfume, body mists, and cosmetic fragrance applications in multiple sizes and designs.',
     targetCategory: 'perfume-bottles',
-    image: 'assets/images/industries/industry-perfume.jpg',
-    webp: 'assets/images/industries/industry-perfume.webp'
+    image: 'assets/images/products/perfume-bottles.jpg',
+    webp: 'assets/images/products/perfume-bottles.webp'
   },
   {
     id: 'water-app',
-    title: 'Water Packaging',
-    desc: 'Reusable, food-grade lined aluminium bottles for pure mineral water and lifestyle hydration.',
+    title: 'Water & Beverage Packaging',
+    desc: 'Lightweight and practical food-grade lined aluminium bottle solutions for water and lifestyle hydration across different available capacities.',
     targetCategory: 'water-bottles',
-    image: 'assets/images/industries/industry-water.jpg',
-    webp: 'assets/images/industries/industry-water.webp'
+    image: 'assets/images/products/water-bottles.jpg',
+    webp: 'assets/images/products/water-bottles.webp'
   },
   {
     id: 'lighting-app',
-    title: 'Lighting Applications',
-    desc: 'Architectural dome light shades, cluster pendants, and industrial LED high-bay reflectors.',
+    title: 'Architectural Dome Lighting',
+    desc: 'Explore our spun aluminium dome shades, reflectors, and pendant lighting range available in different colours, sizes, and designs.',
     targetCategory: 'dome-lights',
-    image: 'assets/images/industries/industry-lighting.jpg',
-    webp: 'assets/images/industries/industry-lighting.webp'
+    image: 'assets/images/products/dome-lights.jpg',
+    webp: 'assets/images/products/dome-lights.webp'
   }
 ];
 

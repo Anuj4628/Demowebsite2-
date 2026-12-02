@@ -1,11 +1,11 @@
 /**
  * OM BOTTLES MFG COMPANY — Interactive Navbar Component
  * Features:
- *  - Centralized, authoritative product categories data source
- *  - Dynamic synchronization of desktop dropdown & mobile submenu
- *  - Smooth hover with 180ms anti-flicker grace period
+ *  - Centralized product categories & certificates dropdown data
+ *  - Dynamic synchronization of desktop dropdowns & mobile submenus
+ *  - Smooth hover with 180ms anti-flicker grace period across all dropdowns
  *  - Responsive sticky header with scroll state
- *  - Mobile drawer with accordion & touch accessibility
+ *  - Mobile drawer with accordions & touch accessibility
  *  - Route & active category detection
  */
 
@@ -21,6 +21,11 @@ export const NAVBAR_PRODUCT_CATEGORIES = [
   { name: 'Aluminium Dome Lights', slug: 'dome-lights', path: 'dome-lights/index.html' }
 ];
 
+export const NAVBAR_CERTIFICATES = [
+  { name: 'GST Registration Certificate', hash: '#gst-certificate', isPdf: false },
+  { name: 'View Official PDF', path: 'certificates/om-bottles-gst-registration-certificate.pdf', isPdf: true }
+];
+
 export function initNavbar() {
   const header = document.querySelector('.om-header');
   if (!header) return;
@@ -29,28 +34,26 @@ export function initNavbar() {
   const drawer = document.querySelector('.om-mobile-drawer');
   const backdrop = document.querySelector('.om-mobile-backdrop');
   const closeBtn = document.querySelector('.om-mobile-close-btn');
-  const accordionBtn = document.querySelector('.om-mobile-accordion-btn');
-  const accordionItem = document.querySelector('.om-mobile-nav-item.has-accordion');
-  const dropdownItem = document.querySelector('.om-nav-item-dropdown');
-  const dropdownTrigger = document.querySelector('.om-dropdown-trigger');
+  const dropdownItems = Array.from(document.querySelectorAll('.om-nav-item-dropdown'));
+  const accordionItems = Array.from(document.querySelectorAll('.om-mobile-nav-item.has-accordion'));
+
+  const currentPath = window.location.pathname.toLowerCase();
 
   // =========================================================================
-  // 1. Centralized Products Dropdown & Submenu Synchronization
+  // 1. Centralized Products & Certificates Dropdown Synchronization
   // =========================================================================
   function syncProductsDropdowns() {
-    const dropdownMenu = document.querySelector('.om-dropdown-menu');
-    const mobileSubmenu = document.querySelector('.om-mobile-submenu');
+    const productsItem = document.querySelector('.om-nav-item-dropdown[data-page="products"]');
+    const productsTrigger = productsItem ? productsItem.querySelector('.om-dropdown-trigger') : null;
+    const dropdownMenu = productsItem ? productsItem.querySelector('.om-dropdown-menu') : null;
+    const mobileSubmenu = document.querySelector('.om-mobile-nav-item[data-page="products"] .om-mobile-submenu');
 
-    // Calculate relative path prefix to pages/products/ based on existing trigger href
     let baseProductsDir = 'pages/products/';
-    if (dropdownTrigger) {
-      const href = dropdownTrigger.getAttribute('href') || '';
+    if (productsTrigger) {
+      const href = productsTrigger.getAttribute('href') || '';
       baseProductsDir = href.replace(/index\.html$/, '');
     }
 
-    const currentPath = window.location.pathname.toLowerCase();
-
-    // Populate or sync Desktop Dropdown Menu
     if (dropdownMenu) {
       dropdownMenu.innerHTML = NAVBAR_PRODUCT_CATEGORIES.map(cat => {
         const catUrl = `${baseProductsDir}${cat.path}`;
@@ -71,7 +74,6 @@ export function initNavbar() {
       }).join('');
     }
 
-    // Populate or sync Mobile Drawer Submenu
     if (mobileSubmenu) {
       mobileSubmenu.innerHTML = NAVBAR_PRODUCT_CATEGORIES.map(cat => {
         const catUrl = `${baseProductsDir}${cat.path}`;
@@ -88,12 +90,76 @@ export function initNavbar() {
     }
   }
 
+  function syncCertificatesDropdowns() {
+    const certItem = document.querySelector('.om-nav-item-dropdown[data-page="certificates"]');
+    const certTrigger = certItem ? certItem.querySelector('.om-dropdown-trigger') : null;
+    const certMenu = certItem ? certItem.querySelector('.om-dropdown-menu') : null;
+    const mobileCertSubmenu = document.querySelector('.om-mobile-nav-item[data-page="certificates"] .om-mobile-submenu');
+
+    let certPageHref = 'pages/certificates/index.html';
+    if (certTrigger) {
+      certPageHref = certTrigger.getAttribute('href') || certPageHref;
+    } else {
+      const fallbackLink = document.querySelector('.om-nav-item[data-page="certificates"] a');
+      if (fallbackLink) {
+        certPageHref = fallbackLink.getAttribute('href') || certPageHref;
+      }
+    }
+
+    // Derive reliable site root prefix from the navbar logo link
+    const logoLink = document.querySelector('.om-logo-link');
+    const logoHref = logoLink ? logoLink.getAttribute('href') || 'index.html' : 'index.html';
+    const rootPrefix = logoHref.replace(/index\.html$/, '');
+
+    const isCertActive = currentPath.includes('/certificates');
+
+    const renderLinkHref = (item) => {
+      if (item.isPdf) {
+        return `${rootPrefix}${item.path}`;
+      }
+      return `${certPageHref}${item.hash || ''}`;
+    };
+
+    if (certMenu) {
+      certMenu.innerHTML = NAVBAR_CERTIFICATES.map((item, idx) => {
+        const href = renderLinkHref(item);
+        const activeClass = !item.isPdf && isCertActive && idx === 0 ? 'is-active' : '';
+        const targetAttrs = item.isPdf ? ' target="_blank" rel="noopener noreferrer"' : '';
+        return `
+          <div class="om-dropdown-item" role="none">
+            <a href="${href}" class="om-dropdown-link ${activeClass}" role="menuitem"${targetAttrs}>
+              <span>${item.name}</span>
+              <svg class="om-dropdown-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </a>
+          </div>
+        `;
+      }).join('');
+    }
+
+    if (mobileCertSubmenu) {
+      mobileCertSubmenu.innerHTML = NAVBAR_CERTIFICATES.map((item, idx) => {
+        const href = renderLinkHref(item);
+        const activeClass = !item.isPdf && isCertActive && idx === 0 ? 'is-active' : '';
+        const targetAttrs = item.isPdf ? ' target="_blank" rel="noopener noreferrer"' : '';
+        return `
+          <a href="${href}" class="om-mobile-sublink ${activeClass}"${targetAttrs}>
+            ${item.name}
+          </a>
+        `;
+      }).join('');
+    }
+  }
+
   syncProductsDropdowns();
+  syncCertificatesDropdowns();
 
   // =========================================================================
-  // 2. Smooth Hover with Anti-Flicker Grace Period
+  // 2. Smooth Hover with Anti-Flicker Grace Period (All Desktop Dropdowns)
   // =========================================================================
-  if (dropdownItem) {
+  dropdownItems.forEach((dropdownItem) => {
+    const dropdownTrigger = dropdownItem.querySelector('.om-dropdown-trigger');
     let closeTimer = null;
 
     function openDropdown() {
@@ -101,6 +167,15 @@ export function initNavbar() {
         clearTimeout(closeTimer);
         closeTimer = null;
       }
+      // Close sibling dropdowns immediately
+      dropdownItems.forEach((other) => {
+        if (other !== dropdownItem) {
+          other.classList.remove('is-open');
+          const otherTrig = other.querySelector('.om-dropdown-trigger');
+          if (otherTrig) otherTrig.setAttribute('aria-expanded', 'false');
+        }
+      });
+
       dropdownItem.classList.add('is-open');
       if (dropdownTrigger) {
         dropdownTrigger.setAttribute('aria-expanded', 'true');
@@ -111,7 +186,6 @@ export function initNavbar() {
       if (closeTimer) {
         clearTimeout(closeTimer);
       }
-      // 180ms grace period keeps dropdown open as cursor transitions diagonally
       closeTimer = setTimeout(() => {
         dropdownItem.classList.remove('is-open');
         if (dropdownTrigger) {
@@ -130,7 +204,7 @@ export function initNavbar() {
         scheduleClose();
       }
     });
-  }
+  });
 
   // =========================================================================
   // 3. Sticky Header Scroll Effect
@@ -202,7 +276,6 @@ export function initNavbar() {
     });
   }
 
-  // Delegate click for mobile links (including dynamically rendered sublinks)
   document.addEventListener('click', function (e) {
     const link = e.target.closest('.om-mobile-nav-link, .om-mobile-sublink, .om-mobile-btn-quote');
     if (link) {
@@ -211,9 +284,12 @@ export function initNavbar() {
   });
 
   // =========================================================================
-  // 5. Mobile Products Accordion Toggle
+  // 5. Mobile Accordions Toggle (Products & Certificates)
   // =========================================================================
-  if (accordionBtn && accordionItem) {
+  accordionItems.forEach((accordionItem) => {
+    const accordionBtn = accordionItem.querySelector('.om-mobile-accordion-btn');
+    if (!accordionBtn) return;
+
     accordionBtn.addEventListener('click', function (e) {
       e.preventDefault();
       e.stopPropagation();
@@ -221,13 +297,13 @@ export function initNavbar() {
       accordionBtn.setAttribute('aria-expanded', isExpanded ? 'true' : 'false');
     });
 
-    // Auto-expand mobile accordion if currently on any products page
-    const currentPath = window.location.pathname.toLowerCase();
-    if (currentPath.includes('/products')) {
+    const pageType = accordionItem.dataset.page;
+    if ((pageType === 'products' && currentPath.includes('/products')) ||
+        (pageType === 'certificates' && currentPath.includes('/certificates'))) {
       accordionItem.classList.add('is-expanded');
       accordionBtn.setAttribute('aria-expanded', 'true');
     }
-  }
+  });
 
   // =========================================================================
   // 6. Escape Key Handler
@@ -237,19 +313,17 @@ export function initNavbar() {
       if (drawer && drawer.classList.contains('is-active')) {
         closeMobileMenu();
       }
-      if (dropdownItem) {
-        dropdownItem.classList.remove('is-open');
-        if (dropdownTrigger) {
-          dropdownTrigger.setAttribute('aria-expanded', 'false');
-        }
-      }
+      dropdownItems.forEach((item) => {
+        item.classList.remove('is-open');
+        const trig = item.querySelector('.om-dropdown-trigger');
+        if (trig) trig.setAttribute('aria-expanded', 'false');
+      });
     }
   });
 
   // =========================================================================
   // 7. Active Navigation State Detection
   // =========================================================================
-  const currentPath = window.location.pathname.toLowerCase();
   const navItems = document.querySelectorAll('.om-nav-item');
   const mobileItems = document.querySelectorAll('.om-mobile-nav-item');
 
@@ -297,6 +371,7 @@ if (document.readyState === 'loading') {
 if (typeof window !== 'undefined') {
   window.OMNavbar = {
     init: initNavbar,
-    categories: NAVBAR_PRODUCT_CATEGORIES
+    categories: NAVBAR_PRODUCT_CATEGORIES,
+    certificates: NAVBAR_CERTIFICATES
   };
 }

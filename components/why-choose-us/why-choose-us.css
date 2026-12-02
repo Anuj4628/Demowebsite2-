@@ -124,7 +124,7 @@
 .om-why-main-frame {
   position: relative;
   width: 100%;
-  height: 380px;
+  aspect-ratio: 16 / 9;
   border-radius: 14px;
   overflow: hidden;
   box-shadow: 0 16px 40px rgba(0, 0, 0, 0.28);
@@ -132,10 +132,16 @@
   background-color: #FFFFFF;
 }
 
+.om-why-main-frame picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
 .om-why-main-img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   object-position: center;
   display: block;
   image-rendering: -webkit-optimize-contrast;
@@ -397,7 +403,7 @@
   }
 
   .om-why-main-frame {
-    height: 340px;
+    aspect-ratio: 16 / 9;
   }
 
   .om-why-us-features {
@@ -430,7 +436,7 @@
   }
 
   .om-why-main-frame {
-    height: 380px;
+    aspect-ratio: 16 / 9;
   }
 
   .om-why-us-features {
@@ -484,7 +490,7 @@
   }
 
   .om-why-main-frame {
-    height: 280px;
+    aspect-ratio: 16 / 9;
   }
 
   .om-why-sub-panels {

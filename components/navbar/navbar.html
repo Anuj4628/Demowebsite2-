@@ -75,9 +75,28 @@
         </li>
 
         <!-- 4. Certificates -->
-        <li class="om-nav-item" data-page="certificates">
-          <a href="pages/certificates/index.html" class="om-nav-link">Certificates</a>
-        </li>
+        <li class="om-nav-item om-nav-item-dropdown" data-page="certificates">
+            <a href="pages/certificates/index.html" class="om-nav-link om-dropdown-trigger" aria-haspopup="true" aria-expanded="false">
+              <span>Certificates</span>
+              <svg class="om-chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </a>
+            <div class="om-dropdown-menu" role="menu" aria-label="Certificates Submenu">
+              <div class="om-dropdown-item" role="none">
+                <a href="pages/certificates/index.html#gst-certificate" class="om-dropdown-link" role="menuitem">
+                  <span>GST Registration Certificate</span>
+                  <svg class="om-dropdown-arrow" viewBox="0 0 24 24" fill="none"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </a>
+              </div>
+              <div class="om-dropdown-item" role="none">
+                <a href="certificates/om-bottles-gst-registration-certificate.pdf" class="om-dropdown-link" role="menuitem" target="_blank" rel="noopener noreferrer">
+                  <span>View Official PDF</span>
+                  <svg class="om-dropdown-arrow" viewBox="0 0 24 24" fill="none"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </a>
+              </div>
+            </div>
+          </li>
 
         <!-- 5. Contact Us -->
         <li class="om-nav-item" data-page="contact">
@@ -168,9 +187,18 @@
     </li>
 
     <!-- 4. Certificates -->
-    <li class="om-mobile-nav-item" data-page="certificates">
-      <a href="pages/certificates/index.html" class="om-mobile-nav-link">Certificates</a>
-    </li>
+    <li class="om-mobile-nav-item has-accordion" data-page="certificates">
+        <button class="om-mobile-accordion-btn" type="button" aria-expanded="false">
+          <span>Certificates</span>
+          <svg class="om-mobile-accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </button>
+        <div class="om-mobile-submenu">
+          <a href="pages/certificates/index.html#gst-certificate" class="om-mobile-sublink">GST Registration Certificate</a>
+          <a href="certificates/om-bottles-gst-registration-certificate.pdf" class="om-mobile-sublink" target="_blank" rel="noopener noreferrer">View Official PDF</a>
+        </div>
+      </li>
 
     <!-- 5. Contact Us -->
     <li class="om-mobile-nav-item" data-page="contact">

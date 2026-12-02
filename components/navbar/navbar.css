@@ -5,6 +5,7 @@
 
 /* Navbar Main Wrapper */
 .om-header {
+  position: -webkit-sticky;
   position: sticky;
   top: 0;
   left: 0;
@@ -27,7 +28,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: var(--navbar-height-desktop, 88px);
+  height: var(--navbar-height-desktop, 104px);
   width: 100%;
   max-width: 1440px;
   margin: 0 auto;
@@ -52,13 +53,12 @@
 }
 
 .om-logo-img {
-  height: var(--logo-height-desktop, 70px);
+  height: var(--logo-height-desktop, 84px);
   width: auto;
-  max-width: 320px;
+  max-width: 380px;
   object-fit: contain;
   display: block;
   image-rendering: -webkit-optimize-contrast;
-  image-rendering: crisp-edges;
 }
 
 /* ==========================================================================
@@ -436,12 +436,11 @@
 }
 
 .om-mobile-logo-img {
-  height: 48px;
+  height: 56px;
   width: auto;
-  max-width: 230px;
+  max-width: 245px;
   object-fit: contain;
   image-rendering: -webkit-optimize-contrast;
-  image-rendering: crisp-edges;
 }
 
 .om-mobile-close-btn {
@@ -618,12 +617,12 @@
 @media (max-width: 1240px) {
   .om-navbar-container {
     padding: 0 24px;
-    height: 82px;
+    height: 94px;
   }
 
   .om-logo-img {
-    height: var(--logo-height-laptop, 64px);
-    max-width: 280px;
+    height: var(--logo-height-laptop, 76px);
+    max-width: 330px;
   }
 
   .om-nav-center {
@@ -647,13 +646,13 @@
 /* Tablet & Mobile Breakpoint (Below 1024px) */
 @media (max-width: 1023px) {
   .om-navbar-container {
-    height: var(--navbar-height-mobile, 74px);
+    height: var(--navbar-height-mobile, 84px);
     padding: 0 20px;
   }
 
   .om-logo-img {
-    height: var(--logo-height-tablet, 58px);
-    max-width: 260px;
+    height: var(--logo-height-tablet, 68px);
+    max-width: 290px;
   }
 
   /* Hide Desktop Center Nav & Right Desktop Button */
@@ -674,13 +673,13 @@
 /* Mobile Screens (Below 576px) */
 @media (max-width: 575px) {
   .om-navbar-container {
-    height: 68px;
+    height: 78px;
     padding: 0 16px;
   }
 
   .om-logo-img {
-    height: var(--logo-height-mobile, 52px);
-    max-width: 220px;
+    height: var(--logo-height-mobile, 62px);
+    max-width: 245px;
   }
 
   .om-hamburger {

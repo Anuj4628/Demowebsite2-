@@ -742,6 +742,118 @@
 }
 
 /* ==========================================================================
+   6B. RECOMMENDED PRODUCTS SECTION
+   ========================================================================== */
+.om-recommended-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+}
+
+.om-rec-card {
+  flex: 0 1 calc(25% - 18px);
+  min-width: 240px;
+  display: flex;
+  flex-direction: column;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 14px;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  box-shadow: 0 4px 16px rgba(13, 31, 60, 0.04);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.om-rec-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px rgba(7, 59, 120, 0.12);
+  border-color: rgba(7, 59, 120, 0.28);
+}
+
+.om-rec-media {
+  position: relative;
+  width: 100%;
+  height: 215px;
+  background: #FFFFFF;
+  border-bottom: 1px solid #F1F5F9;
+  padding: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.om-rec-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  transition: transform 0.35s ease;
+}
+
+.om-rec-card:hover .om-rec-img {
+  transform: scale(1.04);
+}
+
+.om-rec-tag {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 2;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.94);
+  color: #073B78;
+  border: 1px solid #E2E8F0;
+  backdrop-filter: blur(4px);
+}
+
+.om-rec-body {
+  padding: 20px 22px 22px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.om-rec-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #073B78;
+  line-height: 1.3;
+  margin: 0 0 8px 0;
+}
+
+.om-rec-desc {
+  font-size: 14px;
+  line-height: 1.55;
+  color: #556987;
+  margin: 0 0 16px 0;
+  flex-grow: 1;
+}
+
+.om-rec-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #D71920;
+  margin-top: auto;
+  transition: color 0.2s ease, gap 0.2s ease;
+}
+
+.om-rec-card:hover .om-rec-action {
+  color: #073B78;
+  gap: 10px;
+}
+
+/* ==========================================================================
    7. APPLICATION DISCOVERY CARDS
    ========================================================================== */
 .om-apps-grid {
@@ -773,14 +885,21 @@
   width: 100%;
   aspect-ratio: 4 / 3;
   overflow: hidden;
-  background-color: #F8FAFC;
+  background-color: #FFFFFF;
   border-bottom: 1px solid #EEF2F6;
+}
+
+.om-app-media picture {
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 
 .om-app-img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  object-position: center;
   display: block;
   transition: transform 0.5s ease;
 }
@@ -1053,6 +1172,10 @@
     gap: 24px;
   }
 
+  .om-rec-card {
+    flex: 0 1 calc(50% - 12px);
+  }
+
   .om-modal-grid {
     grid-template-columns: 1fr;
     gap: 24px;
@@ -1117,6 +1240,15 @@
   .om-apps-grid {
     grid-template-columns: 1fr;
     gap: 20px;
+  }
+
+  .om-rec-card {
+    flex: 0 1 100%;
+    max-width: 440px;
+  }
+
+  .om-rec-media {
+    height: 200px;
   }
 
   .om-sizes-grid {
